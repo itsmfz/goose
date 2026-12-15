@@ -1,8 +1,20 @@
-# Goose - Local Companion for WHOOP 5.0
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Goose — Developer preview  /  Fork · Swift · Rust · WHOOP 5.0" width="100%">
+</p>
+
+<p align="center"><strong>Explore the Swift interface and Rust processing core of this experimental local companion.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/b-nnett/goose">Upstream</a> &nbsp;·&nbsp; <a href="#project-layout">Project layout</a> &nbsp;·&nbsp; <a href="#build">Build</a> &nbsp;·&nbsp; <a href="#data-and-privacy">Data and privacy</a> &nbsp;·&nbsp; <a href="#design-credit">Design credit</a>
+</p>
+
+---
+
+> **Fork of [b-nnett/goose](https://github.com/b-nnett/goose).** The project description, artwork and development notes below come from upstream. See [upstream releases](https://github.com/b-nnett/goose/releases) for current availability.
 
 **Alpha proof of concept. This build is for developers to evaluate whether a project of this scope is viable. It is not ready to use as an app for tracking personal health data yet.**
 
-If you don't know what Xcode is, or how to build the Rust core, this build is not for you. Come back on 13 June 2026 for the first public beta on TestFlight.
+If you don't know what Xcode is, or how to build the Rust core, this build is not for you.
 
 ![Goose app hero showing a connected WHOOP 5.0 device](docs/assets/readme-hero.png)
 
